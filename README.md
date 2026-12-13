@@ -1,30 +1,40 @@
 ## Hi, I'm Nitin
 
-I'm a Computer Science student at BMS Institute of Technology and Management, Bengaluru (2024 to 2028).
-I mostly write Java, and the part I enjoy most is the backend: how data gets stored, what happens
-when a process crashes halfway through a write, and how to prove with tests that it still works.
+Computer Science student at BMS Institute of Technology and Management, Bengaluru (2024 to 2028).
+I mostly write Java and enjoy backend work: storing data safely, handling crashes, and testing that it all holds up.
 
-Right now I'm looking for backend engineering roles and internships.
+Currently looking for **backend engineering roles and internships**.
 
-### Things I've built
+---
 
-**[WAL-KV-STORE](https://github.com/Nitin571/WAL-KV-STORE)**
-A key-value store I wrote from scratch on top of a write-ahead log. Every write is checksummed and
-flushed to disk before it's acknowledged, so nothing is lost if the process dies. It also does log
-compaction, recovers from half-written records, and has a small Spring Boot API in front of it.
-Covered by 50 tests.
+### Projects
 
-**[DriftGuard](https://github.com/Nitin571/DriftGuard)**
-Give it an OpenAPI spec and a HAR file of real traffic, and it tells you where the API has stopped
-matching its documentation. The backend is Spring Boot with PostgreSQL.
+**[WAL-KV-STORE](https://github.com/Nitin571/WAL-KV-STORE)** : a crash-safe key-value store built from scratch
+- Every write is checksummed and flushed to disk before it's acknowledged, so nothing is lost if the process dies
+- Log compaction, recovery from half-written records, and a Spring Boot REST API on top
+- 50 unit and integration tests
+- *Java 17, Spring Boot, java.nio, JUnit, Docker*
 
-### What I work with
+**[DriftGuard](https://github.com/Nitin571/DriftGuard)** : finds where an API has drifted from its documentation
+- Takes an OpenAPI spec and a HAR file of real traffic, and reports undocumented endpoints and schema mismatches
+- Stores reports in PostgreSQL with Spring Data JPA and Flyway migrations
+- *Java 21, Spring Boot, PostgreSQL*
 
-Java, Spring Boot, REST APIs, JDBC, MySQL, Git, Docker, Postman and IntelliJ for most things.
-I also know some Python and C, the usual web basics (HTML, CSS, JavaScript, PHP), and I've put
-together a few automations with n8n and Telegram bots.
+---
 
-### Elsewhere
+### Skills
 
-I practise DSA on [LeetCode](https://leetcode.com/u/NITIN699/), 428 problems so far, mostly in Java.
-If you want to get in touch, email me at nitiny81688@gmail.com.
+| Area | What I use |
+| :-- | :-- |
+| **Languages** | Java, Python (basic), C |
+| **Backend** | Spring Boot, REST APIs, JDBC |
+| **Databases** | MySQL, SQLite, MongoDB (basic) |
+| **Tools** | Git, Docker, Postman, IntelliJ IDEA, VS Code |
+| **Also** | HTML, CSS, JavaScript, PHP, n8n, Telegram bots |
+
+---
+
+### Find me
+
+- **LeetCode:** [NITIN699](https://leetcode.com/u/NITIN699/), 428 problems solved, mostly in Java
+- **Email:** nitiny81688@gmail.com
