@@ -44,4 +44,4 @@ Currently looking for **backend engineering roles and internships**.
 ### Find me
 
 - **LeetCode:** [NITIN699](https://leetcode.com/u/NITIN699/), 428 problems solved, mostly in Java
-- **Email:** nitiny81688@gmail.com
+- **Email:** nitinydv898989@gmail.com
