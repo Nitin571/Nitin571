@@ -9,6 +9,13 @@ Currently looking for **backend engineering roles and internships**.
 
 ### Projects
 
+**[Unwind](https://github.com/Nitin571/unwind)** : safely undoes what AI agents change in company data
+- Undoes a whole agent run but keeps what people changed afterwards, and sends conflicts to a person for review
+- Checks every change for permission, outdated data and risk before saving it, and records it in a full history
+- React dashboard, and a key-based API so agents in any language can connect
+- 206 unit and integration tests
+- *Java 21, Spring Boot, PostgreSQL, React, TypeScript, Docker*
+
 **[WAL-KV-STORE](https://github.com/Nitin571/WAL-KV-STORE)** : a crash-safe key-value store built from scratch
 - Every write is checksummed and flushed to disk before it's acknowledged, so nothing is lost if the process dies
 - Log compaction, recovery from half-written records, and a Spring Boot REST API on top
